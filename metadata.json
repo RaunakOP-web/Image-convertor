@@ -1,0 +1,5 @@
+{
+  "name": "Simple Image Thresholding Tool",
+  "description": "An application to convert an uploaded color or grayscale image into a binary image using Image Thresholding. Users can adjust the threshold value in real-time and download the resulting image.",
+  "requestFramePermissions": []
+}
